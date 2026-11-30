@@ -1,0 +1,32 @@
+[
+    {
+        "order_id": 1003,
+        "quantity": -1,
+        "price": 200,
+        "status": "completed"
+    },
+    {
+        "order_id": 1005,
+        "quantity": "2",
+        "price": 150,
+        "status": "completed"
+    },
+    {
+        "order_id": 1006,
+        "quantity": 4,
+        "status": "completed"
+    },
+    {
+        "order_id": 1007,
+        "quantity": true,
+        "price": 90,
+        "status": "completed"
+    },
+    null,
+    {
+        "order_id": 1009,
+        "quantity": 2,
+        "price": 75,
+        "status": "unknown"
+    }
+]
