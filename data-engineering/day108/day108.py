@@ -1,12 +1,19 @@
 # Quest 2 — Independent Transaction Handling
+import os
+
 import psycopg
+
+# Set PGPASSWORD in your local environment before running this exercise.
+pg_password = os.environ.get("PGPASSWORD")
+if not pg_password:
+    raise SystemExit("Set PGPASSWORD before running this script.")
 
 conn = psycopg.connect(
     host="localhost",
     port=5432,
     dbname="postgres",
     user="postgres",
-    password="REDACTED"
+    password=pg_password,
 )
 
 cur = conn.cursor()
