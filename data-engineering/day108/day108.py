@@ -1,12 +1,16 @@
 # Quest 2 — Independent Transaction Handling
+import os
 import psycopg
+from dotenv import load_dotenv
+
+load_dotenv()
 
 conn = psycopg.connect(
-    host="localhost",
-    port=5432,
-    dbname="postgres",
-    user="postgres",
-    password="REDACTED"
+    host=os.environ["DB_HOST"],
+    port=int(os.environ["DB_PORT"]),
+    dbname=os.environ["DB_NAME"],
+    user=os.environ["DB_USER"],
+    password=os.environ["DB_PASSWORD"]
 )
 
 cur = conn.cursor()
